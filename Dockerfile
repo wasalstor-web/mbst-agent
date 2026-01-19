@@ -38,6 +38,7 @@ RUN pnpm prune --prod --ignore-scripts
 
 # ---- production stage ----
 FROM prod-deps AS bolt-ai-production
+RUN npm install -g wrangler@4.44.0
 WORKDIR /app
 
 ENV NODE_ENV=production
